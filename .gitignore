@@ -1,0 +1,29 @@
+# Build & packaged outputs
+target/
+**/target/
+*.jar
+!deps/*.jar
+
+# Original binary & reverse-engineering workspace artifacts
+MBedwars-5.5.9.1.jar
+analysis/
+docs/
+tools/
+tests/
+staging/
+javac.*.args
+*.log
+
+# IDE metadata (track only portable IntelliJ IDEA project config)
+.idea/*
+!.idea/.gitignore
+!.idea/compiler.xml
+!.idea/encodings.xml
+!.idea/jarRepositories.xml
+!.idea/misc.xml
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

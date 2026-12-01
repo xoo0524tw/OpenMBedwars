@@ -1,0 +1,39 @@
+#########################
+## Visit the wiki page for further info: https://s.marcely.de/mbww8
+#########################
+
+### Commented out as it's not a feature of "HyPixel". Comment it out if you want to use it
+# view-achievements:
+#   name: '%Lobby_Item_Achievements%'
+#   slot: 0
+#   handler: bedwars:view_achievements
+#   item: nether_star
+#
+# select-team:
+#   name: '%Lobby_Item_SelectTeam%'
+#   slot: 1
+#   handler: bedwars:select_team
+#   item: white_wool
+
+vote-arena: # The unique id of this item. Is not bound to the type of the handler, just has to be unique from others.
+  name: '%Lobby_Item_VoteArena%' # Will be shown when the player holds it on his hand / moves with his cursor over it
+  slot: 0 # The slot at which it's located at. Can go from 0 up to 8. 0 is the very left one.
+  handler: bedwars:vote_arena # The handler of the item that determines what exactly happens when the item is being used.
+  item: map # The item stack that'll be placed at the given slot.
+
+force-start:
+  name: '%Lobby_Item_ForceStart%'
+  slot: 7
+  handler: bedwars:force_start
+  item: clock
+
+leave:
+  name: '%Lobby_Item_Leave%'
+  slot: 8
+  handler: bedwars:leave
+  item: red_bed
+
+
+# You're able to add custom items by simply copy & pasting the existing ones
+# Only make sure that there aren't multiple items with the same id
+# Furthermore, you might want to check out the API for adding your custom handlers

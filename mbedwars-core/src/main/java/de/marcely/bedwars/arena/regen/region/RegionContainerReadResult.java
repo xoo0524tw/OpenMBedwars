@@ -1,0 +1,13 @@
+package de.marcely.bedwars.arena.regen.region;
+
+public enum RegionContainerReadResult {
+   ERROR_INVALID_MAGIC,
+   ERROR_VERSION_TOO_NEW,
+   ERROR_VERSION_TOO_OLD,
+   ERROR_MINECRAFT_VERSION_UNSUPPORTED,
+   ERROR_CORRUPTED,
+   ERROR_FILE_NOT_FOUND,
+   ERROR_FILE_VERSION_UNSUPPORTED,
+   ERROR_UNKNOWN,
+   SUCCESS;
+}

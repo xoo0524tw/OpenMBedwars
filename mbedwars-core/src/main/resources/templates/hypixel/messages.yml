@@ -1,0 +1,199 @@
+Prefix: ''
+JoinMessage: '&7{player} &ehas joined &e(&b{players}&e/&b{maxplayers}&e)!'
+LeaveMessage: '&7{player} &ehas quit!'
+Countdown_Start: ''
+Countdown_Stop: '&cWe don''t have enough players! Start cancelled.'
+Countdown_Counting: '&eThe game starts in &a{number} &eseconds!'
+Countdown_Changed: '&eCountdown has been changed to &a{number} &eseconds!'
+Countdown_Voting_Counting: '&7The &3arena voting &7ends in &3{number} &7seconds!'
+Start_Round: ''
+Win_Money: '&6+{number} Coins'
+Player_Cheating: '&6{player} &ehas been kicked because he was cheating!'
+Player_Loosing: '&6{player} &elost this round!'
+ChangeTeam_Full: '&7{colorcode}{color} &cTeam is already full!'
+ChangeTeam_AlreadyInside: '&cYou are already in the {colorcode}{color}&c team!'
+ChangeTeam_Changed: '&aYou joined into the {colorcode}{color} &ateam!'
+Team_Won: '&6&lWinner Team &3➤ &l{colorcode}Team {color}'
+Stats_By: '&aStats by &7» &f{player}'
+GUI_Achievements_Title: '&7» &5Achievements'
+GUI_SelectTeam_Title: '&7» &bTeam Selector'
+GUI_RunningGames_Title: '&7» &6Running Games'
+GUI_Spectator_Teleporter: 'Teleporter'
+GUI_VoteArena_Title: '&7» &6 Arena Voting'
+GUI_VoteArena_Votes: '&3Votes for Map &7» &b{number} '
+Sign_Lobby: '&aLobby'
+Sign_Running: '&cRunning'
+Sign_Stopped: '&4Stopped'
+Sign_Reseting: '&6Resetting'
+NotAllowed_BedDestroy: '&c&lYou can''t destroy your own bed!'
+NotAllowed_SelectColor: '&cYou cannot select this color &7» {colorcode}{color}&c!'
+Trap: '&e&l&nSomeone Triggered your trap!'
+Teleporter_Failed: '&cTeleporter &7» &cTeleportation has been cancelled!'
+Bridge_NotEnoughMaterials: '&cYou need more &b{material}'
+Lobby_Waiting: ''
+Lobby_Enough: ''
+AlreadyInside_Arena: '&cYou are already inside an arena!'
+Tracker_TrackedPlayer: '&7[&2✔&7] &aTracking the nearest &cEnemy'
+Tracker_ReuseDelay: '&cWait &4{time} seconds&c until you can use the tracker again!'
+Spectator_Join: ''
+Spectator_Leave: '&eYou have respawned!'
+Spectator_HowToQuit: '&7[&6✦&7] &a&lLeave this round using the command &7» &c&n /bw leave'
+EndLobby_Counting: '&7Teleporting you in &b{number} &7seconds to the &2Lobby'
+ArenaVoting_ArenasUpdated: '[&6✦&7] &aThe arenas in the arena voting have been updated!'
+ArenaVoting_Recount_NoArenaToVote: '&7[&6✦&7] &cReseting the countdown: There''s no arena to vote for!'
+ArenaVoting_End: '&7[&6✦&7] &aThe following arena won the voting &6➤ &b{arena}'
+ArenaVoting_Recount_TooFewPlayers: '&cNeed &4{number}&c more players to play in this arena!'
+ArenaVoting_MinPlayers: '&3Players Needed &7»'
+ItemSpawner_Hologram_Title: '{spawnercolor}{spawner} &7» &b{time} &fseconds!'
+MaxPlayers: Max. players &7»
+Lobby_CountdownTitle_GoodLuck: '&f'
+MiniShop_Title: '{title}&7 disappears in &3{time} seconds'
+TeamChest_Title: 'Team Chest: &f{teamcolor}{team}'
+Timer_Ending_Soon: '&7[&6✦&7] &eTime until the &c&lBedwars Finishes&r &7» &6{minutes}
+  Minutes'
+Timer_Ending: '&7[&6✦&7] &c&lBedwars ending in &7» &6&l{seconds} seconds'
+
+Shop_Page_Blocks: "Blocks"
+Shop_Page_Melee: "Melee"
+Shop_Page_Tools: "Tools"
+Shop_Page_Ranged: "Ranged"
+Shop_Page_Potions: "Potions"
+Shop_Page_Utility: "Utility"
+Shop_Item_Wool: "Wool"
+Shop_Item_Wool_Description: "Great for bridging across islands. Turns into your team's color."
+Shop_Item_HardenedClay_Description: "Basic block to defend your bed."
+Shop_Item_BlastProofGlass: "Blast-Proof Glass"
+Shop_Item_BlastProofGlass_Description: "Immune to explosions."
+Shop_Item_EndStone_Description: "Solid block to defend your bed."
+Shop_Item_Ladder_Description: "Useful to save cats stuck in trees."
+Shop_Item_OakWoodPlanks: "Oak Wood Planks"
+Shop_Item_OakWoodPlanks_Description:
+  - "Good block to defend your bed."
+  - "Strong against pickaxes."
+Shop_Item_Obsidian: "Obsidian"
+Shop_Item_Obsidian_Description: "Extreme protection for your bed."
+Shop_Item_StoneSword: "Stone Sword"
+Shop_Item_IronSword: "Iron Sword"
+Shop_Item_DiamondSword: "Diamond Sword"
+Shop_Item_KnockbackStick: "Stick (Knockback I)"
+Shop_Item_PermanentChainmailArmor: "Permanent Chainmail Armor"
+Shop_Item_PermanentChainmailArmor_Description: "Chainmail leggings and boots which you will always spawn with."
+Shop_Item_PermanentIronArmor: "Permanent Iron Armor"
+Shop_Item_PermanentIronArmor_Description: "Iron leggings and boots which you will always spawn with."
+Shop_Item_PermanentDiamondArmor: "Permanent Diamond Armor"
+Shop_Item_PermanentDiamondArmor_Description: "Diamond leggings and boots which you will always crush with."
+Shop_Item_PermanentShears_Description: "Great to get rid of wool. You will always spawn with these shears."
+Shop_Item_WoodenPickaxe: "Wooden Pickaxe (Efficiency I)"
+Shop_Item_IronPickaxe: "Iron Pickaxe (Efficiency II)"
+Shop_Item_GoldenPickaxe: "Golden Pickaxe (Efficiency III, Sharpness II)"
+Shop_Item_DiamondPickaxe: "Diamond Pickaxe (Efficiency III)"
+Shop_Item_WoodenAxe: "Wooden Axe (Efficiency I)"
+Shop_Item_StoneAxe: "Stone Axe (Efficiency I)"
+Shop_Item_IronAxe: "Iron Axe (Efficiency II)"
+Shop_Item_DiamondAxe: "Diamond Axe (Efficiency III)"
+Shop_Item_Shears: "Permanent Shears"
+Shop_Item_UpgradableItem_Description:
+  - "This is an upgradable item."
+  - "It will lose 1 tier upon death!"
+  - ""
+  - "You will permanently respawn with at least the lowest tier."
+Shop_Item_Bow: "Bow"
+Shop_Item_BowPower1: "Bow (Power I)"
+Shop_Item_BowPower1Punch1: "Bow (Power I, Punch I)"
+Shop_Item_PotionSpeed2: "Speed II Potion (45 Seconds)"
+Shop_Item_PotionJump5: "Jump V potion (45 Seconds)"
+Shop_Item_PotionInvisibility: "Invisibility potion (30 Seconds)"
+Shop_Item_GoldenApple: "Golden Apple"
+Shop_Item_GoldenApple_Description: "Well-rounded healing."
+Shop_Item_Bedbug: "Bedbug"
+Shop_Item_Bedbug_Description: "Spawns silverfish where the snowballs lands to distract your enemies. Lasts 15 seconds."
+Shop_Item_DreamDefender: "Dream Defender"
+Shop_Item_DreamDefender_Description: "Iron Golem to defend your base. Lasts 4 minutes."
+Shop_Item_Fireball_Description: "Right-click to launch! Great to knock back enemies walking on thin bridges."
+Shop_Item_TNT_Description: "Instantly ignites, appropriate to explode things!"
+Shop_Item_Enderpearl: "Ender Pearl"
+Shop_Item_Enderpearl_Description: "The quickest way to invade enemy bases."
+Shop_Item_WaterBucket: "Water Bucket"
+Shop_Item_WaterBucket_Description: "Great to slow down approaching enemies. Can also protect against TNT."
+Shop_Item_BridgeEgg: "Bridge Egg"
+Shop_Item_BridgeEgg_Description: "This egg creates a bridge in its trail after being thrown."
+Shop_Item_MagicMilk_Description: "Avoid triggering traps for 30 seconds after consuming."
+Shop_Item_Sponge: "Sponge"
+Shop_Item_Sponge_Description: "Great for soaking up water."
+Shop_Item_CompactPopupTower: "Compact Pop-up Tower"
+Shop_Item_CompactPopupTower_Description: "Place a pop-up defence!"
+Shop_Item_Teleporter_Description:
+  - "&7[&6✦&7] &7&lBeam me up Scotty!"
+  - ""
+  - "&7Teleports you back to your home base after &65 &7seconds."
+Shop_Item_Minishop: "Mobile Shop"
+Shop_Item_Minishop_Description:
+  - "&7[&6✦&7] &7&lGone Shoppin'"
+  - ""
+  - "&7Spawns a shopping station at your current location which follows you around."
+Shop_Item_Rescueplatform: "Rescue Platform"
+Shop_Item_Rescueplatform_Description:
+  - "&7[&6✦&7] &7&lClose call!"
+  - ""
+  - "&7Spawn a little platform underneath you while falling down to save yourself."
+  - "&7» &c&lBreaks after 10 seconds!"
+Shop_Item_Bridge: "Bridge Wand"
+Shop_Item_Bridge_Description:
+  - "&7[&6✦&7] &7&lFast bridging"
+  - ""
+  - "&7Quickly creates a straight lined bridge"
+  - "&7» &c&lRequires Wool"
+Shop_Item_Trap_Description:
+  - "&7[&6✦&7] &7&lGOTCHA"
+  - ""
+  - "&7Enemy walking over it receives blindness and slowness for a short time."
+  - "&7» &c&lRequires Wool"
+Shop_Item_Tntsheep: "TNT Sheep"
+Shop_Item_Tntsheep_Description:
+  - "&7[&6✦&7] &7&l(Bleat SFX)"
+  - ""
+  - "&7Spawn a sheep with an ignited TNT that follows your enemies."
+Shop_Item_PersonalChest: "Mobile Personal Chest"
+Shop_Item_PersonalChest_Description: "Take your personal enderchest everywhere you go!"
+Lobby_Item_Leave_Use:
+  - "&a&lTeleporting you to the lobby in {time} seconds..."
+  - "&a&l Right-click again to cancel the teleport!"
+Lobby_Item_Leave_Cancel: "&c&lTeleport Cancelled!"
+Lobby_Item_Achievements: "&a&lAchievements &7(Right Click)"
+Lobby_Item_ForceStart: "&e&lForce Start &7(Right Click)"
+Lobby_Item_Leave: "&c&lReturn to Lobby &7(Right Click)"
+Lobby_Item_SelectTeam: "&a&lTeam Selector &7(Right Click)"
+Lobby_Item_VoteArena: "&a&lMap Vote &7(Right Click)"
+Deathmessage_Killed: "{teamcolor}{player} &7was killed by {killerteamcolor}{killer}&7."
+Deathmessage_Void: "{teamcolor}{player} &7fell into the void."
+Deathmessage_Explosion: "{teamcolor}{player} &7exploded."
+Deathmessage_Fall: "{teamcolor}{player} &7fell from a high place."
+Deathmessage_Fire: "{teamcolor}{player} &7burned to death."
+Deathmessage_Default: "{teamcolor}{player} &cdied."
+TooFew_Materials: "&cYou don't have enough {missing-name}! Need {missing-amount} more!"
+UpgradeShop_TooFew_Materials: "&cYou don't have enough {missing-name}! Need {missing-amount} more!"
+Color_DarkGreen: "dark green"
+Color_DarkGray: "dark gray"
+ItemShop: "Quick Buy"
+UpgradeShop: "Upgrades & Traps"
+UpgradeShop_Name_SwordDamage: "Sharpened Swords"
+UpgradeShop_Description_SwordDamage: "Your team permanently gains Sharpness on all swords and axes!"
+UpgradeShop_Name_FeatherFall: "Cushioned Boots"
+UpgradeShop_Description_FeatherFall: "Your team permanently gains Feather Falling on your boots!"
+UpgradeShop_Name_Protection: "Reinforced Armor"
+UpgradeShop_Description_Protection: "Your team permanently gains Protection on all armor pieces!"
+UpgradeShop_Name_Haste: "Maniac Miner"
+UpgradeShop_Description_Haste: "All players on your team permanently gain Haste."
+UpgradeShop_Name_SpawnerMultiplier: "Iron Forge"
+UpgradeShop_Description_SpawnerMultiplier: "Upgrade resource spawning and capacity on your island."
+UpgradeShop_Name_HealRange: "Heal Pool"
+UpgradeShop_Description_HealRange: "Creates a Regeneration field around your base!"
+UpgradeShop_Name_EnemyTrap: "Blindness Trap"
+UpgradeShop_Description_EnemyTrap: "Inflicts Blindness and Slowness for 8 seconds."
+UpgradeShop_Name_CounterOffensiveTrap: "Counter-Offensive Trap"
+UpgradeShop_Description_CounterOffensiveTrap: "Grants Speed II and Jump Boost II for 15 seconds to allied players near your base."
+UpgradeShop_Name_EnemyAlarmTrap: "Reveal Trap"
+UpgradeShop_Description_EnemyAlarmTrap: "Reveals invisible players as well as their name and team."
+UpgradeShop_Name_EnemyMiningFatigue: "Miner Fatique Trap"
+UpgradeShop_Description_EnemyMiningFatigue: "Inflict Mining Fatique for 8 seconds."
+UpgradeShop_TrapRemove: "&cRemoved &6{trap} &cfrom the queue!"

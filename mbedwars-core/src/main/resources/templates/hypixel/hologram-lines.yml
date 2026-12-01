@@ -1,0 +1,31 @@
+# ########################
+# Visit the wiki page for further info
+# ########################
+
+# The hologram lines that will appear with the Stats Hologram
+stats-hologram-lines:
+  - "&3Bedwars &bStats - &a{player}"
+  - ""
+  - "&aRank &f- {rank}"
+  - "&aWins &f- {wins}"
+  - "&aWinstreak &f- {winstreak}"
+  - "&aLoses &f- {loses}"
+  - "&aW/L &f- {wl}"
+  - "&aKills &f- {kills}"
+  - "&aDeaths &f- {deaths}"
+  - "&aK/D &f- {kd}"
+  - "&aBeds Destroyed &f- {bedsdestroyed}"
+  - "&aPlaytime &f- {playtime}"
+
+# The hologram lines that will appear with the Ranking Hologram
+ranking-hologram-lines:
+  - "&2&l{rank}"
+  - "&6&n{player}"
+  - ""
+  - "&3Wins &6➤ &f{wins}"
+  - "&3Loses &6➤ &f{loses}"
+  - "&3Kills &6➤ &f{kills}"
+  - "&3Deaths &6➤ &f{deaths}"
+  - "&3Destroyed Beds &6➤ &f{bedsdestroyed}"
+  - "&3K/D &6➤ &f{kd}"
+  - "&3Playtime &6➤ {playtime}"

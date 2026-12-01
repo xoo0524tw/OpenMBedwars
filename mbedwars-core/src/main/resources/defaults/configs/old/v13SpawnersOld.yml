@@ -1,0 +1,43 @@
+#########################
+## Visit the wiki page for further info: https://s.marcely.de/mbww2
+#########################
+
+bronze: # The id of the spawner. Used for storing them. Do not change it after going to production with it!
+  name: '&e%Spawner_Bronze%' # The name that will be displayed. %<entry>% will be taken from the messages file
+  icon: brick # The icon that'll be displayed in e.g. the shop
+  dropping-materials: # The materials which get dropped with this spawner
+    - brick
+  spawn-delay: 1.0 # The period in seconds until it spawns something
+  spawn-radius: 0 # Will spawn it somewhere randomly in this radius
+  tranquil: true # true: Items don't get "pushed" away randomly once they spawn
+  merging: false # Spigot automatically merges items for performance reasons. Setting this to false disables this if there aren't too many laying around
+  max-nearby-items: 0 # After how many items it'll stop spawning any further until they get picked up
+iron:
+  name: '&7%Spawner_Iron%'
+  icon: iron_ingot
+  dropping-materials:
+    - iron_ingot
+  hologram: iron_block
+  spawn-delay: 15.0
+  spawn-sound: BLOCK_WOOD_BREAK
+  spawn-effect: CLOUD
+  spawn-radius: 0
+  tranquil: false
+  merging: false
+  max-nearby-items: 0
+gold:
+  name: '&6%Spawner_Gold%'
+  icon: gold_ingot
+  dropping-materials:
+    - gold_ingot
+  hologram: gold_block
+  spawn-delay: 50.0
+  spawn-sound: BLOCK_STONE_BREAK
+  spawn-effect: MOBSPAWNER_FLAMES
+  spawn-radius: 0
+  tranquil: false
+  merging: false
+  max-nearby-items: 0
+
+# You're able to add custom spawners by simply copy & pasting the existing ones
+# Only make sure that there aren't multiple spawners with the same id

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>de.marcely.bedwars</groupId>
+        <artifactId>mbedwars-nms</artifactId>
+        <version>5.5.9.1</version>
+    </parent>
+
+    <artifactId>mbedwars-nms-v1_19_R2</artifactId>
+
+    <dependencies>
+        <dependency>
+            <groupId>de.marcely.bedwars</groupId>
+            <artifactId>mbedwars-common</artifactId>
+            <version>5.5.9.1</version>
+        </dependency>
+        <dependency>
+            <groupId>de.marcely.bedwars.stubs</groupId>
+            <artifactId>provided-api-stubs</artifactId>
+            <version>5.5.9.1</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/../../deps/provided-api-stubs.jar</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>de.marcely.bedwars.stubs</groupId>
+            <artifactId>stubs-mbedwars-nms-v1_19_R2</artifactId>
+            <version>5.5.9.1</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/../../deps/stubs-mbedwars-nms-v1_19_R2.jar</systemPath>
+            <optional>true</optional>
+        </dependency>
+    </dependencies>
+</project>

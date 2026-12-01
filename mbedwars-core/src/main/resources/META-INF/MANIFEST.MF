@@ -1,0 +1,20 @@
+Manifest-Version: 1.0
+Created-By: Maven JAR Plugin 3.5.1
+Java-Version: 8
+Build-Jdk-Spec: 25
+Class-Path: libs/nv-websocket-client-2.14.jar libs/HikariCP-4.0.3.jar li
+ bs/slf4j-api-2.0.0-alpha1.jar libs/javaluator-3.0.6.jar libs/gson-2.14.
+ 0.jar libs/error_prone_annotations-2.48.0.jar libs/Core-5.5.9.1.jar lib
+ s/API-5.5.9.1.jar libs/Legacy-5.5.9.1.jar libs/Paper_HardFork-5.5.9.1.j
+ ar libs/Spigot_Legacy-5.5.9.1.jar libs/Spigot_Base-5.5.9.1.jar libs/Spi
+ got_v17R1-5.5.9.1.jar libs/Spigot_v18R1-5.5.9.1.jar libs/Spigot_v18R2-5
+ .5.9.1.jar libs/Spigot_v19R1-5.5.9.1.jar libs/Spigot_v19R2-5.5.9.1.jar 
+ libs/Spigot_v19R3-5.5.9.1.jar libs/Spigot_v20R1-5.5.9.1.jar libs/Spigot
+ _v20R2-5.5.9.1.jar libs/Spigot_v20R3-5.5.9.1.jar libs/Spigot_v20R4-5.5.
+ 9.1.jar libs/Spigot_v21R1-5.5.9.1.jar libs/Spigot_v21R2-5.5.9.1.jar lib
+ s/Spigot_v21R3-5.5.9.1.jar libs/Spigot_v21R4-5.5.9.1.jar libs/Spigot_v2
+ 1R5-5.5.9.1.jar libs/Spigot_v21R6-5.5.9.1.jar libs/Spigot_v21R7-5.5.9.1
+ .jar libs/Spigot_v26R1-5.5.9.1.jar libs/kotlin-stdlib-2.4.20.jar libs/a
+ nnotations-26.1.0.jar libs/XSeries-13.7.1.jar
+Main-Class: de.marcely.bedwars.window.Window
+

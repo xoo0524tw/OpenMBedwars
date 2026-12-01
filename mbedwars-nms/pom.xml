@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>de.marcely.bedwars</groupId>
+        <artifactId>mbedwars-parent</artifactId>
+        <version>5.5.9.1</version>
+    </parent>
+
+    <artifactId>mbedwars-nms</artifactId>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>legacy</module>
+        <module>paper-hardfork</module>
+        <module>v1_17_R1</module>
+        <module>v1_18_R1</module>
+        <module>v1_18_R2</module>
+        <module>v1_19_R1</module>
+        <module>v1_19_R2</module>
+        <module>v1_19_R3</module>
+        <module>v1_20_R1</module>
+        <module>v1_20_R2</module>
+        <module>v1_20_R3</module>
+        <module>v1_20_R4</module>
+        <module>v1_21_R1</module>
+        <module>v1_21_R2</module>
+        <module>v1_21_R3</module>
+        <module>v1_21_R4</module>
+        <module>v1_21_R5</module>
+        <module>v1_21_R6</module>
+        <module>v1_21_R7</module>
+        <module>v1_26_R1_3</module>
+        <module>v1_26_R1</module>
+    </modules>
+</project>

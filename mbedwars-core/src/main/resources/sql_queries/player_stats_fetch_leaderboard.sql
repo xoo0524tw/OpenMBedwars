@@ -1,0 +1,1 @@
+CALL `mbedwars_player_fetch_leaderboard`(?, ?, ?)

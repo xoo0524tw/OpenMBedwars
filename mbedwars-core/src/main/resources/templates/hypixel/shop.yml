@@ -1,0 +1,757 @@
+# Wiki Page: https://s.marcely.de/mbww7
+# #### IMPORTANT #####
+# Names surrounded with % will be taken from the messages file.
+# Make sure when creating something new to remove the %!
+# ####################
+
+# Change the layout of the shop here
+# The purpose of a layout is to order and display all the pages & items
+# You are able to choose between:
+#  - Normal
+#  - Hypixel
+#  - HiveMC
+#  - GommeHD
+#  - Rewinside
+#  - Minesucht
+#  - BergwerkLabs
+#  - HypixelV2
+layout-name: HyPixelV2
+
+# You may also display players playing Minecraft's Bedrock Edition a different layout
+# Use "equally" to display the same layout as with the "layout-name" config
+layout-name-bedrock: equally
+
+# Specify here which buygroups should display in single slot Buygroups here will only display one
+# item at a time. You will need to purchase an item for the next one in line to be visiable
+stacked-buygroups: [ axe, pickaxe ]
+
+# Configure the pages, items, products and prices here
+pages:
+  '%Shop_Page_Blocks%':
+    icon: white_terracotta
+    items:
+      - name: '%Shop_Item_Wool%'
+        icon: 'white_wool {Amount:16}'
+        description: '%Shop_Item_Wool_Description%'
+        caps-multiply: 4
+        products:
+          - type: item
+            material: white_wool
+            amount: 16
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 4
+
+      - name: '%Shop_Item_HardenedClay%'
+        icon: 'white_terracotta {Amount:16}'
+        description: '%Shop_Item_HardenedClay_Description%'
+        caps-multiply: 4
+        products:
+          - type: item
+            material: white_terracotta
+            amount: 16
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 12
+
+      - name: '%Shop_Item_BlastProofGlass%'
+        icon: 'glass {Amount:4}'
+        description: '%Shop_Item_BlastProofGlass_Description%'
+        products:
+          - type: item
+            material: white_stained_glass
+            amount: 4
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 12
+
+      - name: '%Shop_Item_Endstone%'
+        icon: 'end_stone {Amount:12}'
+        description: '%Shop_Item_EndStone_Description%'
+        products:
+          - type: item
+            material: end_stone
+            amount: 12
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 24
+
+      - name: '%Shop_Item_Ladder%'
+        icon: 'ladder {Amount:8}'
+        description: '%Shop_Item_Ladder_Description%'
+        products:
+          - type: item
+            material: ladder
+            amount: 8
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 4
+
+      - name: '%Shop_Item_OakWoodPlanks%'
+        icon: 'oak_planks {Amount:16}'
+        description: '%Shop_Item_OakWoodPlanks_Description%'
+        products:
+          - type: item
+            material: oak_planks
+            amount: 16
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 4
+
+      - name: '%Shop_Item_Obsidian%'
+        icon: 'obsidian {Amount:4}'
+        description: '%Shop_Item_Obsidian_Description%'
+        products:
+          - type: item
+            material: obsidian
+            amount: 4
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 4
+
+
+  '%Shop_Page_Melee%':
+    icon: golden_sword
+    items:
+      - name: '%Shop_Item_StoneSword%'
+        icon: stone_sword
+        products:
+          - type: item
+            material: stone_sword
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 10
+
+      - name: '%Shop_Item_IronSword%'
+        icon: iron_sword
+        products:
+          - type: item
+            material: iron_sword
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 7
+
+      - name: '%Shop_Item_DiamondSword%'
+        icon: diamond_sword
+        products:
+          - type: item
+            material: diamond_sword
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 4
+
+      - name: '%Shop_Item_KnockbackStick%'
+        icon: stick {Enchantments:[{id:"minecraft:knockback",lvl:1s}]}
+        products:
+          - type: item
+            material: stick {Enchantments:[{id:"minecraft:knockback",lvl:1s}]}
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 5
+
+
+  '%Shop_Page_Armor%':
+    icon: chainmail_boots
+    items:
+      - name: '%Shop_Item_PermanentChainmailArmor%'
+        icon: 'chainmail_boots'
+        description: '%Shop_Item_PermanentChainmailArmor_Description%'
+        buy-group:
+          name: armor
+          level: 1
+        keep-on-death: true
+        products:
+          - type: item
+            material: chainmail_leggings
+            auto-wear: true
+            unbreakable: true
+            amount: 1
+          - type: item
+            material: chainmail_boots
+            auto-wear: true
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 24
+
+      - name: '%Shop_Item_PermanentIronArmor%'
+        icon: 'iron_boots'
+        description: '%Shop_Item_PermanentIronArmor_Description%'
+        buy-group:
+          name: armor
+          level: 2
+        keep-on-death: true
+        products:
+          - type: item
+            material: iron_leggings
+            auto-wear: true
+            unbreakable: true
+            amount: 1
+          - type: item
+            material: iron_boots
+            auto-wear: true
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 12
+
+      - name: '%Shop_Item_PermanentDiamondArmor%'
+        icon: 'diamond_boots'
+        description: '%Shop_Item_PermanentDiamondArmor_Description%'
+        buy-group:
+          name: armor
+          level: 3
+        keep-on-death: true
+        products:
+          - type: item
+            material: diamond_leggings
+            auto-wear: true
+            unbreakable: true
+            amount: 1
+          - type: item
+            material: diamond_boots
+            auto-wear: true
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 6
+
+
+  '%Shop_Page_Tools%':
+    icon: stone_pickaxe
+    items:
+      - name: '%Shop_Item_Shears%'
+        icon: shears
+        description: '%Shop_Item_PermanentShears_Description%'
+        keep-on-death: true
+        one-time-purchase: true
+        products:
+          - type: item
+            material: shears
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 20
+
+      - name: '%Shop_Item_WoodenPickaxe%'
+        icon: 'wooden_pickaxe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: pickaxe
+          level: 1
+        products:
+          - type: item
+            material: wooden_pickaxe {DisplayName:"§fWooden Pickaxe",Enchantments:[{id:"minecraft:efficiency",lvl:1s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 10
+
+      - name: '%Shop_Item_IronPickaxe%'
+        icon: 'iron_pickaxe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: pickaxe
+          level: 2
+        products:
+          - type: item
+            material: iron_pickaxe {DisplayName:"§fIron Pickaxe",Enchantments:[{id:"minecraft:efficiency",lvl:2s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 10
+
+      - name: '%Shop_Item_GoldenPickaxe%'
+        icon: 'golden_pickaxe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: pickaxe
+          level: 3
+        products:
+          - type: item
+            material: golden_pickaxe {DisplayName:"§fGold Pickaxe",Enchantments:[{id:"minecraft:efficiency",lvl:3s},{id:"minecraft:sharpness",lvl:2s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 3
+
+      - name: '%Shop_Item_DiamondPickaxe%'
+        icon: 'diamond_pickaxe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: pickaxe
+          level: 4
+        products:
+          - type: item
+            material: diamond_pickaxe {DisplayName:"§fDiamond Pickaxe",Enchantments:[{id:"minecraft:efficiency",lvl:3s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 6
+
+      - name: '%Shop_Item_WoodenAxe%'
+        icon: 'wooden_axe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: axe
+          level: 1
+        products:
+          - type: item
+            material: wooden_axe {DisplayName:"§fWooden Axe",Enchantments:[{id:"minecraft:efficiency",lvl:1s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 10
+
+      - name: '%Shop_Item_StoneAxe%'
+        icon: 'stone_axe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: axe
+          level: 2
+        products:
+          - type: item
+            material: stone_axe {DisplayName:"§fStone Axe",Enchantments:[{id:"minecraft:efficiency",lvl:1s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 10
+
+      - name: '%Shop_Item_IronAxe%'
+        icon: 'iron_axe'
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: axe
+          level: 3
+        products:
+          - type: item
+            material: iron_axe {DisplayName:"§fIron Axe",Enchantments:[{id:"minecraft:efficiency",lvl:2s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 3
+
+      - name: "%Shop_Item_DiamondAxe%"
+        icon: diamond_axe
+        description: '%Shop_Item_UpgradableItem_Description%'
+        buy-group:
+          name: axe
+          level: 4
+        products:
+          - type: item
+            material: diamond_axe {Enchantments:[{id:"minecraft:efficiency",lvl:3s}]}
+            unbreakable: true
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 6
+
+
+  '%Shop_Page_Ranged%':
+    icon: bow
+    items:
+      - name: '%Shop_Item_Arrow%'
+        icon: arrow
+        products:
+          - type: item
+            material: arrow
+            amount: 6
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 2
+
+      - name: '%Shop_Item_Bow%'
+        icon: bow
+        products:
+          - type: item
+            material: bow
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 12
+
+      - name: '%Shop_Item_BowPower1%'
+        icon: bow {Enchantments:[{id:"minecraft:power",lvl:1s}]}
+        products:
+          - type: item
+            material: bow {DisplayName:"Bow",Enchantments:[{id:"minecraft:power",lvl:1s}]}
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 20
+
+      - name: '%Shop_Item_BowPower1Punch1%'
+        icon: bow {Enchantments:[{id:"minecraft:power",lvl:1s}]}
+        products:
+          - type: item
+            material: bow {DisplayName:"Bow",Enchantments:[{id:"minecraft:power",lvl:1s},{id:"minecraft:punch",lvl:1s}]}
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 6
+
+
+  '%Shop_Page_Potions%':
+    icon: brewing_stand
+    items:
+      - name: '%Shop_Item_PotionSpeed2%'
+        icon: potion:speed:900:1
+        products:
+          - type: item
+            material: potion:speed:900:1
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 1
+
+      - name: '%Shop_Item_PotionJump5%'
+        icon: potion:jump:900:5
+        products:
+          - type: item
+            material: potion:jump:900:5
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 1
+
+      - name: '%Shop_Item_PotionInvisibility%'
+        icon: potion:invisibility:600:3
+        products:
+          - type: item
+            material: potion:invisibility:600:3
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 2
+
+
+  '%Shop_Page_Utility%':
+    icon: tnt
+    items:
+      - name: '%Shop_Item_GoldenApple%'
+        icon: 'golden_apple'
+        description: '%Shop_Item_GoldenApple_Description%'
+        products:
+          - type: item
+            material: golden_apple
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 3
+
+      - name: '%Shop_Item_Bedbug%'
+        icon: 'snowball'
+        description: '%Shop_Item_Bedbug_Description%'
+        products:
+          - type: special-item
+            special-id: silverfish
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 24
+
+      - name: '%Shop_Item_DreamDefender%'
+        icon: 'ghast_spawn_egg'
+        description: '%Shop_Item_DreamDefender_Description%'
+        products:
+          - type: special-item
+            special-id: GuardDog
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 120
+
+      - name: '%Shop_Item_Fireball%'
+        icon: 'fire_charge'
+        description: '%Shop_Item_Fireball_Description%'
+        products:
+          - type: special-item
+            special-id: fireball
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 40
+
+## START: Multiple TNT for different prices depending on mode
+      - name: '%Shop_Item_TNT%'
+        icon: 'tnt'
+        description: '%Shop_Item_TNT_Description%'
+        restriction: [players_per_team<=2]
+        products:
+          - type: item
+            material: tnt
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 4
+
+      - name: '%Shop_Item_TNT%'
+        icon: 'tnt'
+        description: '%Shop_Item_TNT_Description%'
+        restriction: [players_per_team>=3]
+        products:
+          - type: item
+            material: tnt
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 8
+## END
+
+      - name: '%Shop_Item_Enderpearl%'
+        icon: 'ender_pearl'
+        description: '%Shop_Item_Enderpearl_Description%'
+        products:
+          - type: item
+            material: ender_pearl
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 4
+
+## START: Multiple Water Buckets for different prices depending on mode
+      - name: '%Shop_Item_WaterBucket%'
+        icon: 'water_bucket'
+        description: '%Shop_Item_WaterBucket_Description%'
+        restriction: [players_per_team<=2]
+        products:
+          - type: item
+            material: water_bucket
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 2
+
+      - name: '%Shop_Item_WaterBucket%'
+        icon: 'water_bucket'
+        description: '%Shop_Item_WaterBucket_Description%'
+        restriction: [players_per_team>=3]
+        products:
+          - type: item
+            material: water_bucket
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 3
+## END
+
+      - name: '%Shop_Item_BridgeEgg%'
+        icon: 'egg'
+        description: '%Shop_Item_BridgeEgg_Description%'
+        products:
+          - type: special-item
+            special-id: egg-bridger
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 1
+
+      - name: '%Shop_Item_MagicMilk%'
+        icon: 'milk_bucket'
+        description: '%Shop_Item_MagicMilk_Description%'
+        products:
+          - type: special-item
+            special-id: magicmilk
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 4
+
+## START: Multiple Sponges for different prices depending on mode
+      - name: '%Shop_Item_Sponge%'
+        icon: 'sponge'
+        description: '%Shop_Item_Sponge_Description%'
+        restriction: [players_per_team<=2]
+        products:
+          - type: item
+            material: sponge
+            amount: 4
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 2
+
+      - name: '%Shop_Item_Sponge%'
+        icon: 'sponge'
+        description: '%Shop_Item_Sponge_Description%'
+        restriction: [players_per_team>=3]
+        products:
+          - type: item
+            material: sponge
+            amount: 4
+        prices:
+          - type: spawner-item
+            spawner-id: gold
+            amount: 3
+## END
+
+      - name: '%Shop_Item_CompactPopupTower%'
+        icon: 'chest'
+        description: '%Shop_Item_CompactPopupTower_Description%'
+        products:
+          - type: special-item
+            special-id: tower
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: iron
+            amount: 24
+
+      - name: '%Shop_Item_Tracker%'
+        icon: compass
+        products:
+          - type: special-item
+            special-id: tracker
+            amount: 1
+        prices:
+          - type: spawner-item
+            spawner-id: emerald
+            amount: 1
+
+
+### Commented out as it's not a feature of "HyPixel". Comment it out if you want to use it
+#  '%Shop_Page_Special%':
+#    icon: diamond
+#    items:
+#      - name: '%Shop_Item_Teleporter%'
+#        icon: 'firework_rocket'
+#        description: '%Shop_Item_Teleporter_Description%'
+#        products:
+#          - type: special-item
+#            special-id: teleporter
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: gold
+#            amount: 5
+#
+#      - name: '%Shop_Item_Minishop%'
+#        icon: 'armor_stand'
+#        description: '%Shop_Item_Minishop_Description%'
+#        products:
+#          - type: special-item
+#            special-id: minishop
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: gold
+#            amount: 4
+#
+#      - name: '%Shop_Item_Rescueplatform%'
+#        icon: 'nether_star'
+#        description: '%Shop_Item_Rescueplatform_Description%'
+#        products:
+#          - type: special-item
+#            special-id: rescueplatform
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: gold
+#            amount: 10
+#
+#      - name: '%Shop_Item_Bridge%'
+#        icon: 'blaze_rod'
+#        description: '%Shop_Item_Bridge_Description%'
+#        products:
+#          - type: special-item
+#            special-id: bridge
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: emerald
+#            amount: 2
+#
+#      - name: '%Shop_Item_Trap%'
+#        icon: 'string'
+#        description: '%Shop_Item_Trap_Description%'
+#        products:
+#          - type: special-item
+#            special-id: trap
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: gold
+#            amount: 3
+#
+#      - name: '%Shop_Item_Tntsheep%'
+#        icon: 'hoglin_spawn_egg'
+#        description: '%Shop_Item_Tntsheep_Description%'
+#        products:
+#          - type: special-item
+#            special-id: tntsheep
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: iron
+#            amount: 64
+#
+#      - name: '%Shop_Item_PersonalChest%'
+#        icon: 'ender_chest'
+#        description: '%Shop_Item_PersonalChest_Description%'
+#        products:
+#          - type: item
+#            material: ender_chest
+#            amount: 1
+#        prices:
+#          - type: spawner-item
+#            spawner-id: emerald
+#            amount: 1

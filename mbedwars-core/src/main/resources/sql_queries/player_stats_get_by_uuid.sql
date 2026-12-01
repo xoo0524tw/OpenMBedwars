@@ -1,0 +1,1 @@
+CALL `mbedwars_player_stats_get_by_uuid`(?, ?);

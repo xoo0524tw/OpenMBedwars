@@ -1,0 +1,42 @@
+# Placeholders for every config:
+#      {arena}, {players}, {maxplayers}, {teams}, {maxplayersinteam}, {date},
+#      {bedstate}, {team}, {teamcolor}, {ip}, {teamsleft}, {stats:rank}, {stats:wins},
+#      {stats:bedsdestroyed}, {stats:roundsplayed}, {stats:playtime}, {stats:kd},
+#      {stats:wl}, {stats:loses}, {stats:kills}, {stats:deaths}, {server:onlineplayers},
+#      {plugin:version}
+#      INGAME BOARD ONLY:
+#      {gstats:kills}, {gstats:deaths}, {gstats:bedsdestroyed} {gstats:kd}, {countdown}, {running-time}
+#
+# Extra placeholders for eachteam config:
+#      {color}, {name}, {playersinteam}, {heart}, {firstletter}, {team-indicator}
+
+
+# Set if this scoreboard should be displayed or not
+enabled: true
+
+# The default scoreboard layout for this scoreboard type
+default:
+  title: '&e&lBED WARS'
+  top-lines:
+    - '&7{date}'
+    - ' '
+    - '&fMap: &a{arena}'
+    - '&fPlayers: &a{players}/{maxplayers} '
+    - ' '
+    - '%tweaks_next-tier%'
+    - ' '
+    - 'Mode: &a%tweaks_arena-mode%'
+    - 'Version: &7v{plugin:version}'
+    - ' '
+    - '&e{ip}'
+
+
+# Here you can add scoreboards that may override the default board in certain arenas
+overriding-boards:
+  '[teams=100]':
+    title: ExampleOverrideLayout
+    top-lines:
+      - Top Lines
+    each-team: ''
+    bottom-lines:
+      - Bottom Lines

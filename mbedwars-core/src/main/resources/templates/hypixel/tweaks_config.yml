@@ -1,0 +1,17 @@
+Gen-Tiers-Enabled: true
+Gen-Tiers-Custom-Holo-Enabled: true
+Disable-Empty-Generators: false
+Fireball-Whitelist-Enabled: true
+Personal-Ender-Chests-Enabled: true
+Scoreboard-Updating-Enabled-In-Game: true
+Scoreboard-Updating-Enabled-In-Lobby: true
+Scoreboard-Updating-Interval: 1
+Buy-Message-Enabled: true
+Buy-Message: '&aYou purchased &6{product}'
+Auto-Bed-Break-Message-Enabled: true
+Auto-Bed-Break-Message:
+  - '&c&lAll beds have been destroyed!'
+Bed-Destroy-Title-Enabled: true
+Bed-Destroy-Title: '&cBED DESTROYED!'
+Bed-Destroy-Subtitle: '&fAll beds have been destroyed!'
+Lock-Team-Chest-Enabled: true

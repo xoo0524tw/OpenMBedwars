@@ -1,0 +1,1 @@
+SELECT `player_uuid` FROM `{table}` WHERE `username` = ?

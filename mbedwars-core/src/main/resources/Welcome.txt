@@ -1,0 +1,14 @@
+Welcome welcome!
+
+We noticed that you are running Marcely's Bedwars for the first time on this server.
+To make the setup as easy as possible, we offer you the opportunity to set it up via a web interface (using your browser).
+Note that this is only for the initial setup. You can always configure anything later on.
+
+- Type >> /mbedwars web << to use the web interface.
+- Type >> /mbedwars auto << to not use the web interface and to set this plugin up like any other conventional plugin.
+
+In case you get stuck at any point, don't hesitate to ask us:
+- Support: https://mbedwars.com
+- Discord: https://s.marcely.de/discord
+
+# 03582OJV78W5YWC

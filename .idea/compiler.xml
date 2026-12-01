@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="mbedwars-common" options="-Xpkginfo:always" />
+      <module name="mbedwars-core" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-legacy" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-paper-hardfork" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_17_R1" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_18_R1" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_18_R2" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_19_R1" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_19_R2" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_19_R3" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_20_R1" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_20_R2" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_20_R3" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_20_R4" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R1" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R2" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R3" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R4" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R5" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R6" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_21_R7" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_26_R1" options="-Xpkginfo:always" />
+      <module name="mbedwars-nms-v1_26_R1_3" options="-Xpkginfo:always" />
+      <module name="mbedwars-parent" options="-Xpkginfo:always" />
+    </option>
+  </component>
+</project>

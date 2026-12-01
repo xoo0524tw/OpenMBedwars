@@ -1,0 +1,445 @@
+#########################
+## Visit the wiki page for further info: https://s.marcely.de/mbww16
+#########################
+
+countdown-counting:
+  name: ITEM_FLINTANDSTEEL_USE
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+countdown-donecounting:
+  name: ENTITY_PLAYER_LEVELUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+bed-destroy:
+  name: ENTITY_WITHER_DEATH
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+bed-destroy-enemy:
+  name: ENTITY_WITHER_DEATH
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+team-eliminated:
+  name: ENTITY_ENDERDRAGON_HURT
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+arenagui-addslots:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+arenagui-takeslots:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+arenagui-takeslotsfail:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+arenagui-enableteam:
+  name: UI_BUTTON_CLICK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+arenagui-disableteam:
+  name: UI_BUTTON_CLICK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+arenagui-disableteamfail:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+villagershop-open:
+  name: UI_BUTTON_CLICK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+villagershop-buyfail-onetimepurchase:
+  name: BLOCK_NOTE_BLOCK_BASEDRUM
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+villagershop-buyfail-toofewmaterials:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+villagershop-buyfail-insufficient-permissions:
+  name: BLOCK_NOTE_HARP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+villagershop-buyfail-buygroup:
+  name: BLOCK_NOTE_BLOCK_BASEDRUM
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+villagershop-buysuccess:
+  name: ENTITY_ITEM_PICKUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+upgradeshop-open:
+  name: UI_BUTTON_CLICK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+upgradeshop-buyfail-toofewmaterials:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+upgradeshop-buysuccess:
+  name: ENTITY_ITEM_PICKUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+spectator-leave:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+spectator-border:
+  name: BLOCK_NOTE_BASEDRUM
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+spectator-teleport-open:
+  name: ENTITY_HORSE_BREATHE
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+spectator-teleport-use:
+  name: ITEM_FIRECHARGE_USE
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+spectator-change-speed:
+  name: ENTITY_HORSE_SADDLE
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+spectator-change-arena:
+  name: BLOCK_PORTAL_TRIGGER
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+spectator-change-arena-fail:
+  name: ENTITY_HORSE_JUMP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+extraitem-teleporter-use:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+extraitem-tntsheep-fuse:
+  name: ENTITY_TNT_PRIMED
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+extraitem-minishop-use:
+  name: ENTITY_EXPERIENCE_ORB_PICKUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+extraitem-rescueplatform-use:
+  name: BLOCK_LAVA_EXTINGUISH
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+extraitem-rescueplatform-autobreak:
+  name: BLOCK_SLIME_BREAK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+extraitem-fireball-use:
+  name: ITEM_FIRECHARGE_USE
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-leave:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+lobby-achievements-open:
+  name: ENTITY_CHICKEN_EGG
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-achievements-click:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+lobby-forcestart:
+  name: ENTITY_CAT_HISS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-selectteam-open:
+  name: ENTITY_FIREWORK_BLAST
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+lobby-selectteam-select:
+  name: ENTITY_SHEEP_AMBIENT
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+lobby-selectteam-alreadyselected:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-selectteam-full:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-votearena-open:
+  name: ENTITY_FIREWORK_BLAST
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-votearena-vote:
+  name: ENTITY_PLAYER_LEVELUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+lobby-votearena-alreadyvoted:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-votearena-notvoteable:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+lobby-outofmap:
+  name: ENTITY_CAT_HISS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+achievement-get:
+  name: ENTITY_PLAYER_LEVELUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+playerdeath-effect:
+  name: BLOCK_LAVA_EXTINGUISH
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+cmd-runninggame-failure:
+  name: BLOCK_NOTE_BASEDRUM
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+enderchest-open:
+  name: BLOCK_CHEST_OPEN
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+break-topstatue:
+  name: ENTITY_ARMORSTAND_BREAK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+trap-cause:
+  name: ENTITY_ITEM_BREAK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+trap-owner:
+  name: ENTITY_GHAST_WARN
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+bridge-build:
+  name: BLOCK_STONE_BREAK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+teleporter-counting:
+  name: BLOCK_NOTE_BELL
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 2.0
+
+entity-villager-hurt:
+  name: ENTITY_VILLAGER_HURT
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+entity-villager-death:
+  name: ENTITY_VILLAGER_DEATH
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+entity-player-hurt:
+  name: ENTITY_PLAYER_HURT
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+entity-player-death:
+  name: ENTITY_PLAYER_DEATH
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+entity-armor-stand-hit:
+  name: ENTITY_ARMOR_STAND_HIT
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+entity-armor-stand-break:
+  name: ENTITY_ARMOR_STAND_BREAK
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+timer-ending:
+  name: BLOCK_NOTE_BASS
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+
+pickup-item:
+  name: ENTITY_ITEM_PICKUP
+  is-active: true
+  is-custom-resourcepack: false
+  volume: 1.0
+  pitch: 1.0
+

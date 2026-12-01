@@ -1,0 +1,159 @@
+actionbar-enabled: false
+tab-removenonplayers: true
+tab-removeplayers: true
+upgrade-spawnsize: 20
+hunger: false
+giveitems-on-enabled: true
+giveitems-on-roundstart:
+  - wooden_sword {Unbreakable:1b}
+giveitems-on-roundstart-armor:
+  - leather_helmet {Unbreakable:1b}
+  - leather_chestplate {Unbreakable:1b}
+  - leather_leggings {Unbreakable:1b}
+  - leather_boots {Unbreakable:1b}
+giveitems-on-respawn:
+  - wooden_sword {Unbreakable:1b}
+giveitems-on-respawn-armor:
+  - leather_chestplate {Unbreakable:1b}
+  - leather_helmet {Unbreakable:1b}
+  - leather_leggings {Unbreakable:1b}
+  - leather_boots {Unbreakable:1b}
+giveeffects-on-respawn: [ ]
+armor-interactable: false
+lobby-countdownstart-calculation: ({teamplayers} + {teams}) * 5 + 1
+lobby-join-leave-particles: false
+lobby-printmapinfo-lines:
+  - '&a▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬'
+  - '&f                                 &f&lBed Wars'
+  - '&f'
+  - '&f    &e&lProtect your bed and destroy the enemy beds.'
+  - '&f     &e&lUpgrade yourself and your team by collecting'
+  - '&f   &e&lIron, Gold, Emerald and Diamond from generators'
+  - '&f             &e&lto access powerful upgrades.'
+  - '&f'
+  - '&a▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬'
+lobby-printmapinfo-time: 0
+lobby-countdowntitles:
+  '1': '&c1'
+  '2': '&c2'
+  '3': '&c3'
+  '4': '&e4'
+  '5': '&e5'
+  '9': ' '
+  '10': '&a10'
+lobby-team-onchange-wearcloth-enabled: false
+lobby-team-onchange-wearcloth-materials: [ ]
+lobby-endstats-enabled: false
+endlobby-show-kick-time: false
+endlobby-countdown-time: 10
+endlobby-flying: true
+endlobby-tptolobby: false
+bed-drops-amount: 0
+bed-destroyableby-tnt: false
+bed-hologram-message-alive: '&cProtect your Bed!'
+itemspawner-effect: false
+itemspawner-sound: false
+spawnerhologram-height: 2.0
+ranking-sortation: bedwars:wins
+recalculate-ranking-auto-delay: 10
+recalculate-ranking-auto-period: 60
+notbuildableradius-enabled: true
+explosion-blocks-blacklist:
+  - WHITE_STAINED_GLASS
+diein-void: true
+drops-killer-auto-pickup: true
+deathmessage-custom-killed:
+  - '%Deathmessage_Killed%'
+deathmessage-custom-void:
+  - '%Deathmessage_Void%'
+deathmessage-custom-explosion:
+  - '%Deathmessage_Explosion%'
+deathmessage-custom-fall:
+  - '%Deathmessage_Fall%'
+deathmessage-custom-fire:
+  - '%Deathmessage_Fire%'
+deathmessage-custom-default:
+  - '%Deathmessage_Default%'
+timer-enabled: false
+spectator-nightvision: true
+teleporter-item: firework_rocket
+minishop-item: armor_stand
+rescueplatform-item: nether_star
+tntsheep-item: pig_spawn_egg
+magneticshoes-item: golden_boots
+trap-item: string
+bridge-item: blaze_rod
+guarddog-item: sheep_spawn_egg
+fireball-item: fire_charge
+rescueplatform-material: white_stained_glass
+rescueplatform-nodamage: false
+rescueplatform-autobreak-enabled: true
+tntsheep-fuse-time: 4.0
+bridge-maxlength: 32
+bridge-needsmaterials: false
+bridge-material: white_wool
+guarddog-type: IRON_GOLEM
+guarddog-health: 100
+gui-selectteam-teammaterial: white_wool
+gui-selectteam-teammaterial-lore:
+  - '&7&m--------------'
+  - '&7● %Members%'
+  - '{eachplayer}'
+  - '&7'
+  - '&7&a{players}&8/&a{maxplayersperteam}'
+  - '&7&m--------------'
+gui-selectteam-teammaterial-lore-empty:
+  - '&7&m--------------'
+  - '&7● %No_Members%'
+  - '&7'
+  - '&7&a{players}&8/&a{maxplayersperteam}'
+  - '&7&m--------------'
+gui-selectteam-teammaterial-lore-eachplayer: '&7  - &b{name}'
+gui-selectteam-backgroundmaterial: air
+gui-selectteam-centered: true
+gui-achievements-material-unearned: white_stained_glass_pane
+gui-achievements-material-earned: green_terracotta
+sign-line1: '&e&lBED WARS'
+sign-line2: '&3{arena}'
+sign-line3: '{status}'
+sign-line4: '&b{players}&e/&b{maxplayers} &e| &b{teams}&ex&b{teamsize}'
+signblock-enabled: true
+signblock-material: white_terracotta
+signblock-color-stopped: RED
+signblock-color-lobby: GREEN
+signblock-color-running: RED
+signblock-color-reseting: YELLOW
+statssign-line1: '&e&lBED WARS'
+statssign-line2: '&aRank: &f#{rank}'
+statssign-line3: '&a&l{player}'
+statssign-line4: '&f&lWins: &a{wins}'
+scoreboard-heart-alive: '&a&l✓'
+scoreboard-heart-bed-gone: '&a{playersremaining}'
+scoreboard-heart-dead: '&4&l✗'
+scoreboard-ingame-display-emptyteams: true
+teamchat-public-prefix: '!'
+teamchat-public-prefix-msg: '&6[SHOUT] '
+customchatmessage-enabled: true
+customchatmessage-message: '{public-prefix}{teamcolor}{team} &f{chat}'
+customchatmessage-message-placeholder-team-none: ✖
+customchatmessage-spectator-message: '&7[Spectator] &f{chat}'
+chat-others-unvisible: true
+chat-playing-private: true
+dealer-title: '&bITEM SHOP\n&eRIGHT CLICK'
+upgradedealer-title: '&bUPGRADES\n&eRIGHT CLICK'
+placeholderapi-not-inside-arena: ''
+scoreboard-ingame-teamsleft: '{teamcolor}■'
+forcestart-time: '11'
+lobby-leaveitem-time: 3
+lobby-exbar-animation: false
+scoreboard-team-indicator-placeholder: '&7YOU'
+bed-hologram-enabled: false
+teamchest-enabled: false
+spectator-changespeed-types:
+  - '&aNone:1.0'
+  - '&aI:1.5'
+  - '&aII:2.0'
+  - '&aIII:2.5'
+  - '&aIV:3.0'
+spectator-tp-gui-visible-on-death-spectate: false
+leavemessage-at-end: true

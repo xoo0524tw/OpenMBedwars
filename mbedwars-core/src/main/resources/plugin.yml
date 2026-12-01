@@ -1,0 +1,125 @@
+website: https://mbedwars.com
+version: 5.5.9.1
+name: MBedwars
+author: "Marcel Seibel (aka Marcely1199)"
+main: de.marcely.bedwars.MBedwars
+description: Bedwars is a minigame
+api-version: 1.13
+
+softdepend:
+  - Vault
+  - WorldEdit
+  - FeatherBoard
+  - CloudSystem
+  - GroupManager
+  - VIPHide
+  - ProtocolLib
+  - NickNamer
+  - CaveCloud
+  - CloudNetAPI
+  - AutoNicker
+  - PvPLevels
+  - PlaceholderAPI
+  - BetterNick
+  - TimoCloud
+  - EazyNick
+  - ReformCloudAPISpigot
+  - Spigot-Party-API-PAF
+  - AdvancedReplay
+  - ReplaySystem
+  - NickAPI
+  - NametagEdit
+  - OldCombatMechanics
+  - ViaVersion
+  - ProtocolSupport
+  - PartyAndFriendsGUI
+  - Multiverse-Core
+  - My_Worlds
+  - MultiWorld
+  - Parties
+  - PartyAndFriends
+  - Bedwars1058
+  - SlimeWorldManager
+  - SlimeWorldPlugin
+  - ASPaperPlugin
+  - CMI
+  - floodgate
+  - Geyser-Spigot
+  - Plan
+  - TAB
+  - Essentials
+  - ItemJoin
+
+commands:
+  mbedwars:
+    aliases:
+      - bedwars
+      - bw
+    description: Bedwars is a minigame
+    usage: /mbedwars [args...]
+
+permissions:
+  mbedwars.cmd.stats:
+    description: "Grants access to the \"/bw stats\" command"
+    default: true
+  
+  mbedwars.cmd.join:
+    description: "Grants access to the \"/bw join\" command"
+    default: true
+  
+  mbedwars.cmd.leave:
+    description: "Grants access to the \"/bw leave\" command"
+    default: true
+
+  mbedwars.cmd.rejoin:
+    description: "Grants access to the \"/bw rejoin\" command"
+    default: true
+  
+  mbedwars.cmd.forcestart:
+    description: "Grants access to the \"/bw forcestart\" command and the forcestart item"
+    default: op
+  
+  mbedwars.cmd.kick:
+    description: "Grants access to the \"/bw kick\" command"
+    default: op
+  
+  mbedwars.admin:
+    description: "Grants access to admin specific commands and abilities"
+    default: op
+  
+  mbedwars.arenatp:
+    description: "Allows non-ingame players to teleport themselves into arenas"
+    default: op
+  
+  mbedwars.arenabuild:
+    description: "Allows non-ingame players to break/place blocks inside arenas"
+    default: op
+  
+  mbedwars.betauser:
+    description: "Used for the \"beta\" config. Players with this permission are able to enter arenas if enabled"
+    default: op
+
+  mbedwars.langperuser:
+    description: "Used for the \"language-per-user-requires-permission\" config"
+    default: false
+
+  mbedwars.joinfull:
+    description: "Players joining a full lobby using this permission will kick a random player who doesn't have permission for a slot"
+    default: false
+
+  mbedwars.bypassblockedcommands:
+    description: "Allows players to bypass blocked commands (blocked-commands config)"
+    default: false
+  
+  mbedwars.shopcustomprice:
+    description: "Used for the \"amount-perm\" config for shop prices"
+    default: false
+  
+  mbedwars.specialitem.*:
+    description: "Permission for the config \"specialitem-requiredpermission\""
+    default: false
+
+  mbedwars.shopitem.*:
+    description: "Limits an item's purchasability"
+    default: false
+

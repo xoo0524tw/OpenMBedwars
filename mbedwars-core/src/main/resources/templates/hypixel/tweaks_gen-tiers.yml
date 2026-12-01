@@ -1,0 +1,46 @@
+Gen-Tiers:
+  '1':
+    Action: gen-upgrade
+    Time: 6.0
+    Tier-Name: Diamond II
+    Holo-Usage: '&eTier &cII'
+    Drop-Type: diamond
+    Drop-Speed: 22.5
+    Message: '&bDiamond Generators &ehave been upgraded to Tier &4II'
+
+  '2':
+    Action: gen-upgrade
+    Time: 6.0
+    Tier-Name: Emerald II
+    Holo-Usage: '&eTier &cII'
+    Drop-Type: emerald
+    Drop-Speed: 45.0
+    Message: '&aEmerald Generators &ehave been upgraded to Tier &4II'
+  '3':
+    Action: gen-upgrade
+    Time: 6.0
+    Tier-Name: Diamond III
+    Holo-Usage: '&eTier &cIII'
+    Drop-Type: diamond
+    Drop-Speed: 15.0
+    Message: '&bDiamond Generators &ehave been upgraded to Tier &4III'
+  '4':
+    Action: gen-upgrade
+    Time: 6.0
+    Tier-Name: Emerald III
+    Holo-Usage: '&eTier &cIII'
+    Drop-Type: emerald
+    Drop-Speed: 30.0
+    Message: '&aEmerald Generators &ehave been upgraded to Tier &4III'
+  '5':
+    Action: bed-destroy
+    Time: 5.0
+    Tier-Name: "Bed gone"
+  '6':
+    Action: sudden-death
+    Time: 10.0
+    Tier-Name: "Sudden Death"
+  '7':
+    Action: game-over
+    Time: 10.0
+    Tier-Name: "Game End"
