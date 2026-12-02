@@ -8,7 +8,7 @@ target/
 MBedwars-5.5.9.1.jar
 analysis/
 docs/
-tools/
+/tools/
 tests/
 staging/
 javac.*.args

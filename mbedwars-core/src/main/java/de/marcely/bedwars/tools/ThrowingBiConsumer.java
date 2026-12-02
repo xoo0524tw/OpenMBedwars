@@ -1,0 +1,16 @@
+package de.marcely.bedwars.tools;
+
+import java.util.Objects;
+
+@FunctionalInterface
+public interface ThrowingBiConsumer<T, U> {
+   void accept(T var1, U var2) throws Exception;
+
+   default ThrowingBiConsumer<T, U> andThen(ThrowingBiConsumer<? super T, ? super U> var1) {
+      Objects.requireNonNull(var1);
+      return (var2, var3) -> {
+         this.accept(var2, var3);
+         var1.accept(var2, var3);
+      };
+   }
+}
