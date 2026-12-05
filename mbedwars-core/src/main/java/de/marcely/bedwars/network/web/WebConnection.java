@@ -1,10 +1,11 @@
 package de.marcely.bedwars.network.web;
 
-import de.marcely.bedwars.libraries.com.neovisionaries.ws.client.WebSocket;
-import de.marcely.bedwars.libraries.com.neovisionaries.ws.client.WebSocketAdapter;
-import de.marcely.bedwars.libraries.com.neovisionaries.ws.client.WebSocketException;
-import de.marcely.bedwars.libraries.com.neovisionaries.ws.client.WebSocketFactory;
-import de.marcely.bedwars.libraries.com.neovisionaries.ws.client.WebSocketFrame;
+import com.neovisionaries.ws.client.WebSocket;
+import com.neovisionaries.ws.client.WebSocketAdapter;
+import com.neovisionaries.ws.client.WebSocketException;
+import com.neovisionaries.ws.client.WebSocketFactory;
+import com.neovisionaries.ws.client.WebSocketFrame;
+import java.io.IOException;
 import java.net.URI;
 import java.util.List;
 import java.util.Map;
@@ -16,7 +17,7 @@ public abstract class WebConnection extends WebSocketAdapter {
    private final WebProtocolManager protocolManager;
    private boolean disconnected = false;
 
-   public WebConnection(URI var1) {
+   public WebConnection(URI var1) throws IOException {
       this.webSocket = new WebSocketFactory().createSocket(var1);
       this.protocolManager = new WebProtocolManager(this);
       this.webSocket.addListener(this);

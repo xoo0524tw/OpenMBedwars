@@ -2,6 +2,7 @@ package de.marcely.bedwars.network.web;
 
 import de.marcely.bedwars.core.threading.MThread.ThreadType;
 import de.marcely.bedwars.libraries.org.jetbrains.annotations.Nullable;
+import java.io.IOException;
 import java.net.URI;
 import java.util.Timer;
 import java.util.TimerTask;
@@ -103,7 +104,7 @@ public final class WebServiceCommunication {
       return true;
    }
 
-   private void openConnection(@Nullable final CommandSender var1) {
+   private void openConnection(@Nullable final CommandSender var1) throws IOException {
       this.connection = new WebConnection(URI.create("wss://mcserviceauth.marcely.de:443")) {
          @Override
          public void onAuthenticated() {
@@ -207,7 +208,8 @@ public final class WebServiceCommunication {
             Console.warn("The use of this plugin has been banned for you.");
             Console.warn("If you think that you didn't do anything wrong or think that this is an error, then please contact our support.");
             Console.warn("============================");
-            Util.shutdownPlugin(true, Service.moduleStoreHandler);
+            // 實機測試：保留封鎖處理原碼，暫停停用外掛與刪除模組。
+            // Util.shutdownPlugin(true, Service.moduleStoreHandler);
          } else if (var1 == WebConnection.DisconnectReason.LOGIN_FAIL_UNSUPPORTED_BEDWARS) {
             Console.warn("=============================");
             Console.warn("It seems like your current version (" + MBedwars.getVersion() + ") is outdated.");
